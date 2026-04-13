@@ -1,0 +1,11 @@
+﻿venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+output/*.jpg
+output/*.png
+output/temp_*
+node_modules/
+frontend/dist/
+.vscode/
